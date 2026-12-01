@@ -1,0 +1,5 @@
+{
+  "name": "my-mods-codex-usage",
+  "owner": { "name": "pooh9135" },
+  "plugins": [{ "name": "codex-usage", "source": "./" }]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "codex-usage",
+  "version": "0.1.0",
+  "description": "Shows the OpenAI Codex model in use, today's Codex tokens, the rate limit left and the last Codex activity in the prompt footer",
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
